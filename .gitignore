@@ -11,6 +11,7 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
 # Runtime data
 pids
+# amin-gholami-refat-tejarat
 *.pid
 *.seed
 *.pid.lock
